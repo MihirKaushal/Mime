@@ -1,0 +1,23 @@
+{
+  "name": "mime-ai-gesture-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A privacy-first Chrome extension for touchless browsing with hand gestures.",
+  "scripts": {
+    "prepare:mediapipe": "node scripts/prepare-mediapipe.mjs",
+    "dev": "npm run prepare:mediapipe && vite",
+    "check": "tsc --noEmit",
+    "build": "npm run prepare:mediapipe && npm run check && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "0.10.35"
+  },
+  "devDependencies": {
+    "@types/chrome": "0.2.2",
+    "@types/node": "26.1.1",
+    "typescript": "7.0.2",
+    "vite": "8.1.5"
+  }
+}

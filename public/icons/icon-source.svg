@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="background" x1="18" y1="10" x2="112" y2="121" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B72FF"/>
+      <stop offset="1" stop-color="#5135C7"/>
+    </linearGradient>
+    <linearGradient id="gesture" x1="37" y1="34" x2="93" y2="97" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DAD3FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="#0C0F1A"/>
+  <rect x="7" y="7" width="114" height="114" rx="25" fill="url(#background)"/>
+  <path
+    d="M33 91V51.5c0-5 3.8-9 8.5-9 4.6 0 8.4 4 8.4 9v19.4-27.2c0-5.4 4-9.7 9-9.7s9 4.3 9 9.7v26.1-21.2c0-5.2 3.9-9.4 8.8-9.4 4.8 0 8.7 4.2 8.7 9.4v24.1-15.4c0-4.8 3.6-8.8 8.2-8.8s8.3 4 8.3 8.8v24.1c0 17.7-13.5 32.1-30.1 32.1H61.9C46 113.5 33 103.4 33 91Z"
+    fill="url(#gesture)"
+  />
+  <path
+    d="M32.7 68.5 21.9 58.1c-3.7-3.6-3.8-9.5-.3-13.1 3.4-3.5 9-3.4 12.5.1L50 61"
+    fill="none"
+    stroke="url(#gesture)"
+    stroke-width="10"
+    stroke-linecap="round"
+  />
+  <circle cx="96" cy="30" r="7" fill="#5AE0BA"/>
+</svg>

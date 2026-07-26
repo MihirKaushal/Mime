@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mime Settings</title>
+    <link rel="stylesheet" href="./options.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="options-header">
+        <div class="brand">
+          <div class="brand-mark">M</div>
+          <div class="brand-copy">
+            <strong>Mime Settings</strong>
+            <span>AI Gesture Assistant</span>
+          </div>
+        </div>
+        <span class="save-status" id="save-status"></span>
+      </header>
+
+      <form id="settings-form">
+        <section class="card settings-section">
+          <div class="section-copy">
+            <span>Time</span>
+            <h2>Wrist gesture</h2>
+            <p>Choose what appears and how the clock is formatted.</p>
+          </div>
+          <div class="section-fields">
+            <div class="field">
+              <label for="clock-format">Clock format</label>
+              <select id="clock-format">
+                <option value="12h">12-hour</option>
+                <option value="24h">24-hour</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="time-view">Default view</label>
+              <select id="time-view">
+                <option value="clock">Clock</option>
+                <option value="timer">Timer</option>
+                <option value="stopwatch">Stopwatch</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="timer-minutes">Timer minutes</label>
+              <input id="timer-minutes" type="number" min="1" max="180" />
+            </div>
+          </div>
+        </section>
+
+        <section class="card settings-section">
+          <div class="section-copy">
+            <span>Utilities</span>
+            <h2>Weather & calendar</h2>
+            <p>Configure local cards and external calendar routing.</p>
+          </div>
+          <div class="section-fields">
+            <div class="field field-wide">
+              <label for="location-query">Weather location</label>
+              <div class="inline-control">
+                <input
+                  id="location-query"
+                  type="search"
+                  placeholder="City or postal code"
+                />
+                <button class="secondary-button" id="find-location" type="button">
+                  Find
+                </button>
+              </div>
+              <small id="location-result">No city selected</small>
+            </div>
+            <div class="field">
+              <label for="calendar-target">Calendar target</label>
+              <select id="calendar-target">
+                <option value="mime">Mime Calendar</option>
+                <option value="google">Google Calendar</option>
+                <option value="outlook">Outlook Calendar</option>
+              </select>
+            </div>
+          </div>
+        </section>
+
+        <section class="card settings-section">
+          <div class="section-copy">
+            <span>Recognition</span>
+            <h2>Gesture behavior</h2>
+            <p>Longer holds reduce false activations but feel less immediate.</p>
+          </div>
+          <div class="section-fields">
+            <div class="field">
+              <label for="hold-ms">Hold duration</label>
+              <select id="hold-ms">
+                <option value="500">Fast · 0.5 seconds</option>
+                <option value="700">Balanced · 0.7 seconds</option>
+                <option value="1000">Deliberate · 1 second</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="cooldown-ms">Gesture cooldown</label>
+              <select id="cooldown-ms">
+                <option value="1500">1.5 seconds</option>
+                <option value="2500">2.5 seconds</option>
+                <option value="4000">4 seconds</option>
+              </select>
+            </div>
+          </div>
+        </section>
+
+        <section class="card settings-section">
+          <div class="section-copy">
+            <span>Permissions</span>
+            <h2>Website access</h2>
+            <p>
+              All-site access lets Mime place its UI on pages automatically.
+              Without it, click Mime on each page you want to use.
+            </p>
+          </div>
+          <div class="permission-control">
+            <span class="status-pill" id="site-access-status">Checking</span>
+            <button class="secondary-button" id="toggle-site-access" type="button">
+              Change access
+            </button>
+          </div>
+        </section>
+
+        <div class="form-actions">
+          <button class="primary-button" type="submit">Save settings</button>
+        </div>
+      </form>
+    </main>
+    <script type="module" src="./options.ts"></script>
+  </body>
+</html>

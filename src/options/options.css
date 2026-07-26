@@ -1,0 +1,88 @@
+@import "../shared/base.css";
+
+.options-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.save-status {
+  color: #65dfbd;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+#settings-form {
+  display: grid;
+  gap: 14px;
+}
+
+.settings-section {
+  display: grid;
+  grid-template-columns: minmax(180px, 0.75fr) minmax(0, 1.5fr);
+  gap: 36px;
+  padding: 28px;
+}
+
+.section-copy > span {
+  color: #9c88ff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.section-copy h2 {
+  margin: 7px 0 0;
+  font-size: 20px;
+  letter-spacing: -0.025em;
+}
+
+.section-copy p {
+  margin: 10px 0 0;
+  color: #858fa9;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.section-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-content: start;
+  gap: 18px;
+}
+
+.field-wide {
+  grid-column: 1 / -1;
+}
+
+.inline-control {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 9px;
+}
+
+.permission-control {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding: 10px 0;
+}
+
+@media (max-width: 720px) {
+  .settings-section {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .section-fields {
+    grid-template-columns: 1fr;
+  }
+}

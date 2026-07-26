@@ -1,0 +1,136 @@
+@import "../shared/base.css";
+
+body {
+  min-width: 280px;
+}
+
+.panel-shell {
+  display: grid;
+  gap: 14px;
+  padding: 16px;
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2px 2px 8px;
+}
+
+.brand-mark {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  font-size: 18px;
+}
+
+.icon-button {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid rgb(158 167 197 / 14%);
+  border-radius: 12px;
+  background: rgb(255 255 255 / 4%);
+  color: #cbd1e3;
+}
+
+.status-card,
+.section,
+.diagnostic-card {
+  border: 1px solid rgb(158 167 197 / 13%);
+  border-radius: 20px;
+  background: rgb(20 23 36 / 82%);
+}
+
+.status-card {
+  display: grid;
+  gap: 22px;
+  padding: 22px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 100% 0%, rgb(128 100 255 / 22%), transparent 50%),
+    rgb(20 23 36 / 88%);
+}
+
+.status-card h1 {
+  margin: 15px 0 0;
+  font-size: 26px;
+  letter-spacing: -0.045em;
+  line-height: 1.05;
+}
+
+.status-card p,
+.section-note,
+.privacy p,
+.diagnostic-card p {
+  margin: 9px 0 0;
+  color: #8d97b0;
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+.section {
+  padding: 18px;
+}
+
+.section-heading span,
+.privacy > span {
+  color: #9e89ff;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.section-heading h2 {
+  margin: 5px 0 0;
+  font-size: 16px;
+  letter-spacing: -0.02em;
+}
+
+.gesture-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.gesture-grid button {
+  display: grid;
+  min-height: 74px;
+  place-items: center;
+  padding: 10px;
+  border: 1px solid rgb(158 167 197 / 12%);
+  border-radius: 14px;
+  background: rgb(255 255 255 / 3%);
+  color: #cbd1e3;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.gesture-grid button:hover {
+  border-color: rgb(128 100 255 / 35%);
+  background: rgb(128 100 255 / 8%);
+}
+
+.gesture-grid button span {
+  color: #ad9cff;
+  font-size: 22px;
+}
+
+.diagnostic-card {
+  padding: 14px 16px;
+  border-color: rgb(255 113 128 / 18%);
+  background: rgb(255 83 102 / 7%);
+}
+
+.diagnostic-card strong {
+  color: #ffa0aa;
+  font-size: 12px;
+}
+
+.privacy {
+  background: rgb(67 216 177 / 5%);
+}

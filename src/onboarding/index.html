@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Set up Mime</title>
+    <link rel="stylesheet" href="./onboarding.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark">M</div>
+          <div class="brand-copy">
+            <strong>Mime</strong>
+            <span>AI Gesture Assistant</span>
+          </div>
+        </div>
+        <div class="step-count" id="step-count">Step 1 of 4</div>
+      </header>
+
+      <section class="card onboarding-card">
+        <div class="progress" aria-hidden="true">
+          <span id="progress-bar"></span>
+        </div>
+
+        <section class="step is-active" data-step="1">
+          <div class="eyebrow">Welcome to Mime</div>
+          <h1>Make the web respond to you.</h1>
+          <p class="lede">
+            Mime recognizes deliberate hand gestures and turns them into useful
+            browser actions. Camera frames stay on this device and are never
+            uploaded.
+          </p>
+
+          <div class="feature-grid">
+            <article>
+              <span>⌚</span>
+              <strong>Time</strong>
+              <p>Point at your wrist for a clock, timer, or stopwatch.</p>
+            </article>
+            <article>
+              <span>☁</span>
+              <strong>Weather</strong>
+              <p>Point upward for a live weather card in the current page.</p>
+            </article>
+            <article>
+              <span>▣</span>
+              <strong>Utilities</strong>
+              <p>Capture screenshots, open notes, calendars, and Gemini.</p>
+            </article>
+          </div>
+
+          <div class="step-actions">
+            <span></span>
+            <button class="primary-button" data-next>Begin setup</button>
+          </div>
+        </section>
+
+        <section class="step" data-step="2">
+          <div class="eyebrow">Permissions</div>
+          <h1>You stay in control.</h1>
+          <p class="lede">
+            Mime needs camera access for local landmark tracking. Website access
+            is optional, but enables overlays across pages without reactivating
+            Mime on every site.
+          </p>
+
+          <div class="permission-list">
+            <article>
+              <div class="permission-icon">◉</div>
+              <div>
+                <strong>Camera access</strong>
+                <p>Used only for on-device hand and pose landmarks.</p>
+                <span class="status-pill" id="camera-status">Not granted</span>
+              </div>
+              <button class="secondary-button" id="grant-camera">
+                Allow camera
+              </button>
+            </article>
+
+            <article>
+              <div class="permission-icon">◇</div>
+              <div>
+                <strong>Website overlays</strong>
+                <p>Lets Mime show its interface on HTTP and HTTPS pages.</p>
+                <span class="status-pill" id="sites-status">Optional</span>
+              </div>
+              <button class="secondary-button" id="grant-sites">
+                Allow websites
+              </button>
+            </article>
+          </div>
+
+          <div class="privacy-note">
+            <strong>Privacy promise</strong>
+            <span>
+              Raw webcam frames remain inside Mime's local processing context.
+              Only recognized gesture names are sent to the extension service
+              worker.
+            </span>
+          </div>
+
+          <p class="inline-error" id="permission-error" role="alert"></p>
+          <div class="step-actions">
+            <button class="secondary-button" data-back>Back</button>
+            <button class="primary-button" data-next id="permissions-next" disabled>
+              Continue
+            </button>
+          </div>
+        </section>
+
+        <section class="step" data-step="3">
+          <div class="eyebrow">Preferences</div>
+          <h1>Make Mime feel like yours.</h1>
+          <p class="lede">
+            These can be changed later from the extension's options page.
+          </p>
+
+          <div class="settings-grid">
+            <div class="field">
+              <label for="clock-format">Clock format</label>
+              <select id="clock-format">
+                <option value="12h">12-hour clock</option>
+                <option value="24h">24-hour clock</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="time-view">Wrist gesture opens</label>
+              <select id="time-view">
+                <option value="clock">Clock</option>
+                <option value="timer">Timer</option>
+                <option value="stopwatch">Stopwatch</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="timer-minutes">Default timer</label>
+              <input id="timer-minutes" type="number" min="1" max="180" value="5" />
+            </div>
+            <div class="field">
+              <label for="calendar-target">Calendar gesture opens</label>
+              <select id="calendar-target">
+                <option value="mime">Mime Calendar</option>
+                <option value="google">Google Calendar</option>
+                <option value="outlook">Outlook Calendar</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="location-box">
+            <div>
+              <strong>Weather location</strong>
+              <span id="location-result">No city selected</span>
+            </div>
+            <div class="location-search">
+              <input
+                id="location-query"
+                type="search"
+                placeholder="City or postal code"
+                autocomplete="postal-code"
+              />
+              <button class="secondary-button" id="find-location">Find</button>
+            </div>
+            <p class="inline-error" id="location-error" role="alert"></p>
+          </div>
+
+          <div class="step-actions">
+            <button class="secondary-button" data-back>Back</button>
+            <button class="primary-button" id="finish-setup">Finish setup</button>
+          </div>
+        </section>
+
+        <section class="step completion" data-step="4">
+          <div class="completion-mark">✓</div>
+          <div class="eyebrow">Setup complete</div>
+          <h1>Mime is ready.</h1>
+          <p class="lede">
+            Open a normal webpage and click Mime's toolbar icon to start or stop
+            gesture recognition. The icon shows <strong>ON</strong> while the
+            camera is active.
+          </p>
+          <div class="next-steps">
+            <span>1</span><p>Pin Mime to the Chrome toolbar.</p>
+            <span>2</span><p>Open a regular website.</p>
+            <span>3</span><p>Click Mime once, then hold a gesture steadily.</p>
+          </div>
+          <div class="step-actions">
+            <button class="secondary-button" id="open-settings">
+              Review settings
+            </button>
+            <button class="primary-button" id="close-onboarding">
+              Start browsing
+            </button>
+          </div>
+        </section>
+      </section>
+    </main>
+    <script type="module" src="./onboarding.ts"></script>
+  </body>
+</html>

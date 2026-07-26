@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mime</title>
+    <link rel="stylesheet" href="./sidepanel.css" />
+  </head>
+  <body>
+    <main class="panel-shell">
+      <header class="panel-header">
+        <div class="brand">
+          <div class="brand-mark">M</div>
+          <div class="brand-copy">
+            <strong>Mime</strong>
+            <span>AI Gesture Assistant</span>
+          </div>
+        </div>
+        <button class="icon-button" id="open-settings" title="Open settings">
+          ⚙
+        </button>
+      </header>
+
+      <section class="status-card">
+        <div>
+          <span class="status-pill" id="runtime-status">Mime is off</span>
+          <h1 id="status-heading">Ready when you are.</h1>
+          <p id="status-copy">
+            Start Mime to turn on local camera processing.
+          </p>
+        </div>
+        <button class="primary-button" id="toggle-mime">Start Mime</button>
+      </section>
+
+      <section class="diagnostic-card" id="diagnostic-card" hidden>
+        <strong>Needs attention</strong>
+        <p id="diagnostic-error"></p>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <div>
+            <span>Development controls</span>
+            <h2>Test gesture actions</h2>
+          </div>
+        </div>
+        <p class="section-note">
+          These buttons bypass recognition so each browser action can be tested
+          before tuning gesture thresholds.
+        </p>
+
+        <div class="gesture-grid" id="gesture-grid">
+          <button data-gesture="WRIST_CLOCK"><span>⌚</span>Time</button>
+          <button data-gesture="POINT_UP"><span>☁</span>Weather</button>
+          <button data-gesture="FINGER_FRAME"><span>▣</span>Screenshot</button>
+          <button data-gesture="AIR_WRITE"><span>✎</span>Notes</button>
+          <button data-gesture="C_SHAPE"><span>C</span>Calendar</button>
+          <button data-gesture="EAR_MUTE"><span>◖</span>Mute tab</button>
+          <button data-gesture="THINKING"><span>◇</span>Gemini</button>
+        </div>
+      </section>
+
+      <section class="section privacy">
+        <span>Local by design</span>
+        <p>
+          Mime packages MediaPipe and its models inside the extension. Webcam
+          frames are processed locally and are not stored.
+        </p>
+      </section>
+    </main>
+    <script type="module" src="./sidepanel.ts"></script>
+  </body>
+</html>
